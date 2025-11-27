@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio 228536</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Portafolio 228536</div>
+    </header>
+
+    <main class="wrap">
+      <
+      <section
+        class="hero-landing"
+        style="
+          --hero-img: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80');
+        "
+      >
+        <div class="hero-inner">
+          <h1>Proyectos publicos</h1>
+          <p>Proyectos en los que participe</p>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-grid">
+          <figure class="about-fig">
+            <img
+              id="about-img"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsZ4WwvLl4kKl8ETPClry8gmZ4ai8RMrdn_B5Ks5mGj6c9aHzaJQSVi5-g-nd-Oxw3oJJa94JV2nCON2QmMqycqrMnX1dsQDxiiFy7Cbo&s=10"
+              alt="foto"
+              width="900"
+              height="900"
+              loading="lazy"
+            />
+          </figure>
+          <div class="about-text">
+            <h2>Sobre mi</h2>
+            <p>
+              Soy desarrollador web con enfoque en front end y productos simples
+              y rapidos. Me gusta trabajar con html, css, java y js. (Si, me veo
+              exactamente asi).
+            </p>
+            <ul class="tags">
+              <li>html</li>
+              <li>css</li>
+              <li>js</li>
+              <li>java</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects">
+        <div class="projects-head">
+          <h2>Listado</h2>
+          <div class="projects-tools">
+            <input
+              id="search"
+              class="search"
+              placeholder="Buscar por titulo, descripcion o tecnologia"
+            />
+            <span id="msg" class="msg inline" role="status"></span>
+          </div>
+        </div>
+        <div id="grid" class="grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Alejandro Castro Valenzuela</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
